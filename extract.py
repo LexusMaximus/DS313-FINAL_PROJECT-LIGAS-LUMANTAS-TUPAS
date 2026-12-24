@@ -8,3 +8,5 @@ duckdb.sql("""
     TO 'bronze.parquet'
     (FORMAT PARQUET);
 """)
+
+duckdb.sql("SELECT COUNT(*) AS bronze_rows FROM 'bronze.parquet'").show()
